@@ -6,6 +6,7 @@ date: 2026-08-30 17:48:00 -0400
 last_modified_at: 2026-08-30 17:48:00 -0400
 author_profile: true
 comments: false
+published: false
 tags: [social-media, AI, agentic-interfaces, newsfeed, decentralization, platform-governance, research-notes]
 excerpt: "When I started reading the recent 'After the Feed' report from New Public and Eli Pariser, I was skeptical about the potential for AI to disrupt social media feeds wholesale... After reading the report, some skepticism remains, but I’m excited both to investigate some of the premises they put forward, and the emerging tooling and initiatives that may provide credence to those premises."
 ---
