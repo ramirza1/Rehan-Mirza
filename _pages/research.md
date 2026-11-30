@@ -118,6 +118,10 @@ author_profile: true
   <ul>
     <li>
       "Motivated moderation: How partisan alignment influences civility judgments in community-based meme forums."
+      Poster. Mirza, R., <a href="https://tip.fsi.stanford.edu/evergreen-trust-and-safety-research-conference" target="_blank" rel="noopener">Trust and Safety Research Conference (TSRC)</a>, Stanford University, October 1&ndash;2, 2026.
+    </li>
+    <li>
+      "Motivated moderation: How partisan alignment influences civility judgments in community-based meme forums."
       <a href="https://drive.google.com/file/d/1e5vQUHZ77IMvCyfx73x5mosuHgvBFPyj/view?usp=sharing" target="_blank" rel="noopener">Slides</a>.
       Mirza, R., <a href="https://www.asc.upenn.edu/research/centers/cind2026" target="_blank" rel="noopener">"Guardrails in Communication Networks"</a>, Center for Information Networks and Democracy, May 1, 2026.
     </li>
