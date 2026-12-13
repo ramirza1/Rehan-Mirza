@@ -21,7 +21,7 @@ main:
     url: "/phd-guidance/"
 
   - title: "Pensieve"
-    url: https://pensieve-live.streamlit.app/
+    url: https://pensieve.rehanmirza.net/
 
   - title: "Blog"
     url: "/blog/"
