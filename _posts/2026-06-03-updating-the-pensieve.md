@@ -10,7 +10,7 @@ tags: [research, phd, academic-notes, knowledge-management, semantic-search, AI-
 excerpt: "A quick process update on the Pensieve: the Note Generator is a form that makes it simpler to consolidate my research notes, and some deployment improvements under the hood."
 ---
 
-A quick update on the [Pensieve](https://pensieve.rehanmirza.net/) - a tool I introduced [earlier this year](https://rehanmirza.net/introducing-the-pensieve/) for searching across my research notes and papers.
+A quick update on the [Pensieve](https://pensieve-live.streamlit.app/) - a tool I introduced [earlier this year](https://rehanmirza.net/introducing-the-pensieve/) for searching across my research notes and papers.
 
 <!--more-->
 
