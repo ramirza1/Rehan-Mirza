@@ -26,7 +26,7 @@ To address this, I built the Pensieve. This is effectively a search engine for m
 
 ## Try it yourself
 
-If you'd like to take a look at how the tool works, you can check out a [live demo of the tool](https://pensieve-live.streamlit.app/). If you'd like to build out your own version of the tool, you can find the [code on GitHub](https://github.com/ramirza1/pensieve-project-template). You can configure the tool to either run locally, or host it on a web server. Please read through the README carefully to figure out how you can organize your notes and set up the tool.
+If you'd like to take a look at how the tool works, you can check out a [live demo of the tool](https://pensieve.rehanmirza.net/). If you'd like to build out your own version of the tool, you can find the [code on GitHub](https://github.com/ramirza1/pensieve-project-template). You can configure the tool to either run locally, or host it on a web server. Please read through the README carefully to figure out how you can organize your notes and set up the tool.
 
 ## On the use of AI as a research tool
 
